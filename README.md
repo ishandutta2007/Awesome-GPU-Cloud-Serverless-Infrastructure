@@ -97,6 +97,7 @@ The sector is currently **moderately fragmented with strong oligopolistic tenden
 - 🚀 **Maximum Inference Throughput**: Standardize on **[vllm-project/vllm](https://github.com/vllm-project/vllm)** or **[sgl-project/sglang](https://github.com/sgl-project/sglang)** backed by **[triton-inference-server/server](https://github.com/triton-inference-server/server)** on bare-metal or reserved instances from **[Lambda](https://lambda.ai/)** or **[Nebius AI](https://nebius.com/)**.
 - 🔀 **Multi-Cloud Arbitrage & Fallback**: Run **[skypilot-org/skypilot](https://github.com/skypilot-org/skypilot)** to burst workloads across disparate providers or compare live bidding prices using **[Prime Intellect](https://app.primeintellect.ai/)**.
 - 🌐 **Ultra-Scale Distributed Training**: Reserve dedicated NVIDIA Quantum-2 InfiniBand HGX clusters on **[CoreWeave](https://www.coreweave.com/)**, **[Crusoe Cloud](https://www.crusoe.ai/)**, or **[Lambda](https://lambda.ai/)** to eliminate multi-node communication bottlenecks.
+- 📊 **Live GPU & LLM Pricing Benchmarks**: Compare daily verified hourly GPU rates across RunPod (Secure vs. Community Cloud), Vast.ai, Vultr, Lambda, and Modal alongside live LLM API token pricing via **[ComputeCalc Live](https://computecalc.dev/live)** (includes open CSV/JSON feeds and an MCP server).
 
 ---
 
